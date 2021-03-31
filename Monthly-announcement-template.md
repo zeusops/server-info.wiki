@@ -9,19 +9,19 @@
   Kept
 ```
 
-Mod changes to the **main mod pack**:
+Mod changes in the **main mod pack**:
 ```diff
 + Added
 - Removed
 ```
 
-Mod changes to the **extra terrain pool**:
+Mod changes in the **extra terrain pool**:
 ```diff
 + Added
 - Removed
 ```
 
-Mod changes to the **optional mod collection**:
+Mod changes in the **optional mod collection**:
 ```diff
 + Added
 - Removed
