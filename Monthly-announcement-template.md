@@ -46,5 +46,5 @@ CPT N. Name
 1LT N. Name
 ```
 
-<link to CO screenshot>
-<link to mod screenshot(s)>
+link to CO screenshot
+link to mod screenshot(s)
