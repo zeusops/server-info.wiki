@@ -60,7 +60,7 @@
 
 6. Restart the Arma 3 Launcher, check that the dependencies are correct and confirm that you can join the server
 7. Update officers
-   1. Update TS roles (MAJ, CPT, 1LT/2LT). People not voted in and those left out of the polls go to 2LT
+   1. Update TS roles (1x MAJ, 2x CPT, 2x 1LT, rest 2LT). People not voted in and those left out of the polls go to 2LT
    2. Update the [Attendance](https://zeusops.com/attendance) sheet
    3. Update the members of the [zeusops-co](https://groups.google.com/g/zeusops-co/members) Google Group (grants edit access to the Attendance sheet and others)
 8. Post screenshots of the mod and CO votes to #community, copy image URLs to the announcement
