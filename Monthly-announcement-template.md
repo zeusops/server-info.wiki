@@ -1,4 +1,4 @@
-@everyone: **Updates of Month 2021**
+@everyone: **Updates of Month 2022**
 
 **Terrains** in the default collection:
 ```diff
@@ -28,7 +28,6 @@ Mod changes in the **optional mod collection**:
 ```
 
 **Rule changes:**
-
 > - First rule
 > - Second rule
 
