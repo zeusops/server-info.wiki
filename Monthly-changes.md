@@ -63,8 +63,8 @@
    1. Update TS roles (1x MAJ, 2x CPT, 2x 1LT, rest 2LT). People not voted in and those left out of the polls go to 2LT
    2. Update the [Attendance](https://zeusops.com/attendance) sheet
    3. Update the members of the [zeusops-co](https://groups.google.com/g/zeusops-co/members) Google Group (grants edit access to the Attendance sheet and others)
-8. Post screenshots of the mod and CO votes to #community, copy image URLs to the announcement
-9. Fill in the announcement template
+8. Fill in the announcement template
    1. Write explanations for any unusual mod changes (mods that weren't voted, dependencies, workshop reuploads etc)
    2. Remember to check the [meeting notes](https://zeusops.com/co) for any rule changes and other things of note
+9. Add screenshots of the mod and CO votes as attachments in the announcement
 10. Post the announcement and enjoy the ![:notification:](https://cdn.discordapp.com/emojis/417348567082991621.png?v=1)s
