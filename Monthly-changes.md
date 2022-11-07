@@ -47,7 +47,7 @@
 
 3. Update the mods on the server
 
-   Note: All mod lists are located under `zeusops@poseidon.zeusops.com:modlists/`
+   Note: All mod lists are located under `arma@hestia.zeusops.com:modlists/`
 
    1. Add any newly added mods to `main.txt` and `allmods.txt`
    2. Delete lines corresponding to removed mods and terrains, add voted in terrains to `main.txt`
