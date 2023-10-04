@@ -1,6 +1,8 @@
-@everyone: **Updates of Month 2022**
+# Updates of Month 2023
+@everyone
 
-**Terrains** in the default collection:
+## Mods
+### Terrains in the default collection
 ```diff
   Kept
   Kept
@@ -8,40 +10,37 @@
 - Removed
   Kept
 ```
-
-Mod changes in the **main mod pack**:
+### Mod changes in the main mod pack
+```diff
++ Added
+- Removed
+```
+### Mod changes in the extra terrain pool
+```diff
++ Added
+- Removed
+```
+### Mod changes in the optional mod collection
 ```diff
 + Added
 - Removed
 ```
 
-Mod changes in the **extra terrain pool**:
-```diff
-+ Added
-- Removed
-```
-
-Mod changes in the **optional mod collection**:
-```diff
-+ Added
-- Removed
-```
-
-**Rule changes:**
+## Rule changes
 > - First rule
 > - Second rule
 
-**Discord changes:**
+## TeamSpeak changes
+Description here
 
-#channel_name Description for a new channel
-#old_name -> #new_name
+## Discord changes
+- #channel_name Description for a new channel
+- #old_name -> #new_name
 
-**COs** this month:
+## COs this month
 ```
 MAJ N. Name
 CPT N. Name
-CPT N. Name
-1LT N. Name
 1LT N. Name
 ```
 
