@@ -53,14 +53,14 @@
    2. Delete lines corresponding to removed mods and terrains, add voted in terrains to `main.txt`
    3. Check that the changes on the server match the list created above. `git diff` on WSL is your friend
 
-4. Run `update-mods.sh allmods` (or some batch file with the same effect) to download the new mods and launch the server
+4. Run `update-mods.sh allmods` to download the new mods and launch the server
 5. Update the dependencies of the [zeusopsmod](https://zeusops.com/mod) and the content of the collections: [main](https://zeusops.com/mods), [extra terrains](https://zeusops.com/terrains), [optional pool](https://zeusops.com/optional)
    
    Note: All used mods should be found in the Favourite Mods list of the zeusoperations account. If that is not the case, add missing mods to favourites.
 
 6. Restart the Arma 3 Launcher, check that the dependencies are correct and confirm that you can join the server
 7. Update officers
-   1. Update TS roles (1x MAJ, 2x CPT, 2x 1LT, rest 2LT). People not voted in and those left out of the polls go to 2LT
+   1. Update TS roles (1x MAJ, 1x CPT, 1x 1LT, rest 2LT). People not voted in and those left out of the polls go to 2LT
    2. Update the [Attendance](https://zeusops.com/attendance) sheet
    3. Update the members of the [zeusops-co](https://groups.google.com/g/zeusops-co/members) Google Group (grants edit access to the Attendance sheet and others)
 8. Fill in the announcement template
