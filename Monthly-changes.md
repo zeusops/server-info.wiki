@@ -53,7 +53,7 @@
    2. Delete lines corresponding to removed mods and terrains, add voted in terrains to `main.txt`
    3. Check that the changes on the server match the list created above. `git diff` on WSL is your friend
 
-4. Run `update-mods.sh allmods` to download the new mods and launch the server
+4. Run `update-mods.sh main` (alternatively just restart the server) to download the new mods and launch the server
 5. Update the dependencies of the [zeusopsmod](https://zeusops.com/mod) and the content of the collections: [main](https://zeusops.com/mods), [extra terrains](https://zeusops.com/terrains), [optional pool](https://zeusops.com/optional)
    
    Note: All used mods should be found in the Favourite Mods list of the zeusoperations account. If that is not the case, add missing mods to favourites.
