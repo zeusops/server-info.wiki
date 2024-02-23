@@ -1,3 +1,5 @@
+# completely outdated, not in use right now
+
 CNTR version v1.1.0
 
 ## poseidon
